@@ -1,0 +1,33 @@
+.plant-card {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #dee2e6;
+  transition: box-shadow 0.3s ease;
+}
+
+.plant-card:hover {
+  box-shadow: 0 4px 16px rgba(0, 0, 0, 0.15);
+}
+
+.plant-card .card-title small {
+  font-size: 0.75rem;
+  margin-top: 0.25rem;
+}
+
+.light-icon,
+.water-icon,
+.light-dot,
+.water-dot {
+  font-size: 1.1rem;
+}
+
+.plant-card .btn:disabled {
+  opacity: 0.65;
+}
+
+.plant-card .badge {
+  font-size: 0.75rem;
+}
+
+.plant-card .card-text {
+  margin-bottom: 0;
+}

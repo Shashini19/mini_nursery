@@ -1,0 +1,16 @@
+.plant-form {
+  box-shadow: 0 2px 8px rgba(0, 0, 0, 0.1);
+  border: 1px solid #dee2e6;
+}
+
+.plant-form .form-control:disabled,
+.plant-form .form-select:disabled {
+  background-color: #e9ecef;
+  color: #6c757d;
+  cursor: not-allowed;
+}
+
+.plant-form .btn:disabled {
+  opacity: 0.65;
+  cursor: not-allowed;
+}

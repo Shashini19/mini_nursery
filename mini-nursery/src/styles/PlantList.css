@@ -1,0 +1,32 @@
+.plant-list {
+  max-height: 600px;
+  overflow-y: auto;
+}
+
+.plant-list .list-group-item {
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.plant-list .list-group-item:hover {
+  background-color: #f8f9fa;
+}
+
+.plant-list .list-group-item.active {
+  background-color: #0d6efd;
+  border-color: #0d6efd;
+  color: white;
+}
+
+.plant-list .list-group-item small {
+  display: block;
+}
+
+.plant-list .list-group-item .badge {
+  font-size: 0.65rem;
+  padding: 0.25rem 0.4rem;
+}
+
+.plant-list .list-group-item {
+  padding: 0.6rem 0.8rem;
+}
